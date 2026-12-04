@@ -4,7 +4,7 @@
 
 DWG Viewer is a Chrome extension that opens .dwg and .dxf drawings in a browser tab and renders them on your own machine. Parsing and drawing happen locally, so the file never leaves the computer. It is built for quick checks of plans and technical drawings, for people who don't have CAD software at hand, and it requires Chrome 116 or newer.
 
-> **📦 Install DWG Viewer from Chrome Web Store** — free, one click, no sign-up: https://chromewebstore.google.com/detail/dwg-viewer/hnggijihdepajfkjoeglkpjgionnpeoj
+> [**📦 Install DWG Viewer from Chrome Web Store**](https://chromewebstore.google.com/detail/dwg-viewer/hnggijihdepajfkjoeglkpjgionnpeoj) — free, one click, no sign-up
 
 <p align="center">
   <img src="dwg-viewer-floor-plan.png" alt="cad viewer showing a colored floor plan in Chrome">
@@ -59,19 +59,13 @@ Yes. The same tab works as a dxf reader for exports from CNC machines and other 
 **Where do my drawings go?**
 Nowhere. They are rendered locally and never uploaded. Closing the tab clears them; only your settings are stored.
 
-<p align="center">
-  <img src="screenshots/dwg-file-viewer-print-pdf.png" alt="dxf file viewer printing the current view to PDF">
-</p>
-
-<!-- СКРИН: диалог печати или сохранения PDF поверх чертежа: виден текущий масштаб, включенные слои, имя файла и дата в имени экспорта -->
-
 ## Privacy
 
 The store listing declares no data collection, and the code follows it. Drawings stay on the machine and no account is involved; the only stored data is your UI settings. The developer states that data is neither collected nor sold and that the extension is not used for purposes unrelated to viewing drawings. The broad host permission exists to fetch a clicked drawing link with that site's cookies, and page content is never read. The code is published under GPL-3.0 in this repository, so the claims above can be checked directly. The privacy page linked below covers each case in detail.
 
 ## Links
 
-- **Install** — Chrome Web Store: https://chromewebstore.google.com/detail/dwg-viewer/hnggijihdepajfkjoeglkpjgionnpeoj — free, one click, no sign-up.
+- **Install** — [Chrome Web Store](https://chromewebstore.google.com/detail/dwg-viewer/hnggijihdepajfkjoeglkpjgionnpeoj) — free, one click, no sign-up.
 - **Privacy** — what DWG Viewer does and doesn't collect: https://pinwisp.com/dwg-viewer/privacy/
 - **More free tools** — [pinwisp.com](https://pinwisp.com) — other small, useful utilities from the same developer.
 
