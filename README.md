@@ -7,7 +7,7 @@ DWG Viewer is a Chrome extension that opens .dwg and .dxf drawings in a browser 
 > **📦 Install DWG Viewer from Chrome Web Store** — free, one click, no sign-up: https://chromewebstore.google.com/detail/dwg-viewer/hnggijihdepajfkjoeglkpjgionnpeoj
 
 <p align="center">
-  <img src="dwg-viewer-floor-plan.png" alt="cad viewer showing a colored floor plan in Chrome">
+  <img src="dxf-viewer-layer-panel.png" alt="cad viewer showing a colored floor plan in Chrome">
 </p>
 
 <!-- СКРИН: открытый план этажа в табе Chrome на тёмном фоне: цветные линии, штриховка, размеры и текст; вкладка развернута, интерфейс расширения виден целиком -->
@@ -23,7 +23,7 @@ Several things stay out of scope, and the listing says so plainly. There is no e
 Drop a file on the tab or pick it through the icon. The third path matters when drawings arrive as links: click a .dwg or .dxf link on any page and DWG Viewer fetches that link with the site's own cookies. This explains the broad install warning; the extension reads the address of the clicked link, nothing else from the page. Closing the tab clears the drawing from memory.
 
 <p align="center">
-  <img src="screenshots/dxf-viewer-layer-panel.png" alt="dwg reader layer panel with dark background">
+  <img src="dwg-viewer-floor-plan.png" alt="dwg reader layer panel with dark background">
 </p>
 
 <!-- СКРИН: панель слоёв поверх чертежа: часть слоёв выключена, рядом кнопки show all и hide all, внизу статус-бар с количеством объектов -->
